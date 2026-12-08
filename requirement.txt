@@ -1,5 +1,5 @@
-torch
-torchvision
-pillow
-matplotlib
-scikit-learn
+torch>=2.0.0          
+torchvision>=0.15.0   
+pillow>=9.5.0         
+matplotlib>=3.7.0     
+scikit-learn>=1.3.0   
