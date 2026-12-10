@@ -114,8 +114,8 @@ weighted avg       0.89      0.89      0.89      2500
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com shyamganesh555 / VisionTransformer_from_Scratch.git
+cd VisionTransformer_from_Scratch
 ```
 
 ### 2. Install Dependencies
