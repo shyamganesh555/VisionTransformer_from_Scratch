@@ -13,8 +13,7 @@ Trained entirely from scratch without pre-trained weights, this model achieves *
 4. [Dataset & Augmentation Pipeline](#dataset--augmentation-pipeline)
 5. [Training & Optimization Strategy](#training--optimization-strategy)
 6. [Results & Evaluation](#results--evaluation)
-7. [Installation & Usage](#installation--usage)
-8. [Acknowledgments & References](#acknowledgments--references)
+7. [Acknowledgments & References](#acknowledgments--references)
 
 ---
 
@@ -90,7 +89,6 @@ To prevent overfitting when training a ViT from scratch on a medium-sized datase
 ---
 
 ## Results & Evaluation
-
 Evaluated on the held-out **2,500-image validation set** using `best_model.pt` (`Best Val Loss: 0.3607`):
 
 ```text
@@ -107,35 +105,6 @@ weighted avg       0.89      0.89      0.89      2500
 * **Validation Accuracy:** **89.0%**
 * **Best Validation Loss:** **0.3607**
 * Includes smoothed training/validation loss curves and live URL inference testing on unseen Wikimedia Commons images.
-
----
-
-## Installation & Usage
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com shyamganesh555 / VisionTransformer_from_Scratch.git
-cd VisionTransformer_from_Scratch
-```
-
-### 2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Run Training or Inference
-Open `Vision_Transformer_Cat_and_Dogs_scratch.ipynb` in Jupyter Notebook or Google Colab (GPU runtime recommended).
-
-* To **train from scratch**, run all cells sequentially.
-* To **run inference only**, ensure `best_model.pt` is in your working directory, instantiate `VisionTransformer`, load the state dictionary, and pass any transformed 128 × 128 image tensor:
-
-```python
-model = VisionTransformer(
-    img_size=128, patch_size=8, n_embd=256, n_heads=4, n_layers=6, dropout=0.1
-).to(device)
-model.load_state_dict(torch.load("best_model.pt", map_location=device))
-model.eval()
-```
 
 ---
 
